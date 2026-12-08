@@ -14,7 +14,6 @@ test(`Verify Edso learn application `, async ({ page }) => {
 
 test(`Verify peoplenexusai application `, async ({ page }) => {
     await page.goto('https://www.peoplenexusai.com/');
-    await page.waitForTimeout(2000);
     expect(true).toBe(false);
 });
 

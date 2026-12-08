@@ -7,6 +7,7 @@ test(`Verify new Edso Services application`, async ({ page }) => {
 
 test(`Verify Edso Learn Test application `, async ({ page }) => {
     console.log("Verify Edso Learn Test application");
+    console.log("Good Morning...");
 });
 
 //test.skip() : used to skip a test execution
