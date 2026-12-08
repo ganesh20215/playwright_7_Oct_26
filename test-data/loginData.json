@@ -1,0 +1,19 @@
+[
+    {
+        "userName": "standard_user",
+        "password": "secret_sauce",
+        "result": "sucess"
+    },
+    {
+        "userName": "standard_user",
+        "password": "invalidPassword"
+    },
+    {
+        "userName": "invalidUserName",
+        "password": "secret_sauce"
+    },
+    {
+        "userName": "invalidUserName",
+        "password": "invalidPassword"
+    }
+]
