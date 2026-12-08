@@ -6,7 +6,7 @@ test(`test case 1`, async ({ page }) => {
 });
 
 test(`test case 2`, async ({ page }) => {
-    console.log("Ashwini Test Case 2");
+    console.log("Test Case 2");
 });
 
 test.afterEach(async({page}, testInfo)=>{
