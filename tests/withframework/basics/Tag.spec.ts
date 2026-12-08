@@ -10,7 +10,7 @@ test(`Verify test case 2 @sanity`, async ({ page }) => {
 });
 
 test(`Verify test case 3`, { tag: ['@smoke', '@regression'] }, async ({ page }) => {
-    console.log("Test Case 3");
+    console.log("Gauri Test Case 3");
 });
 
 test(`Verify test case 4`, async ({ page }) => {
