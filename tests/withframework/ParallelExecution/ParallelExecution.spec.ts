@@ -13,7 +13,6 @@ test(`Verify Amazon application`, async ({ page }) => {
 
 test(`Verify Google `, async ({ page }) => {
     await page.goto('https://www.google.com/');
-    console.log("Good Morning...");
     await page.waitForTimeout(2000);
 });
 
