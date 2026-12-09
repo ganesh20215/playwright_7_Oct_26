@@ -15,6 +15,7 @@ test.describe('Account Creation', () => {
 
     test(`Verify new Test 3 : parallel`, async ({ page }) => {
         console.log("Verify new Test 3 : parallel");
+         console.log("Good Morning...");
     });
 
 });
